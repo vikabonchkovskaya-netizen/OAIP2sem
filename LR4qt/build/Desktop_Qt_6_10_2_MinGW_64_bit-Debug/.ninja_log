@@ -1,0 +1,27 @@
+# ninja log v7
+16	3130	7963438108320958	Lab4_Task5_autogen/timestamp	864bcdd78fce6a2a
+16	3130	7963438108320958	Lab4_Task5_autogen/mocs_compilation.cpp	864bcdd78fce6a2a
+16	3130	7963438108320958	C:/Vika/553501/OAiP/LR4qt/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/Lab4_Task5_autogen/timestamp	864bcdd78fce6a2a
+16	3130	7963438108320958	C:/Vika/553501/OAiP/LR4qt/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/Lab4_Task5_autogen/mocs_compilation.cpp	864bcdd78fce6a2a
+3146	17697	7963438111557617	CMakeFiles/Lab4_Task5.dir/Lab4_Task5_autogen/mocs_compilation.cpp.obj	f4ee7e18c9a82ca
+3342	18271	7963438113519554	CMakeFiles/Lab4_Task5.dir/main.cpp.obj	a73432251831c1bf
+3540	19649	7963438115508906	CMakeFiles/Lab4_Task5.dir/task5.cpp.obj	d468e3d82435ab4c
+19649	21463	7963438276601649	Lab4_Task5.exe	ec6952e635652d50
+20	4146	7963450448807983	LR4_autogen/timestamp	9e541fce7a02cec0
+20	4146	7963450448807983	LR4_autogen/mocs_compilation.cpp	9e541fce7a02cec0
+20	4146	7963450448807983	C:/Vika/553501/OAiP/LR4qt/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/LR4_autogen/timestamp	9e541fce7a02cec0
+20	4146	7963450448807983	C:/Vika/553501/OAiP/LR4qt/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/LR4_autogen/mocs_compilation.cpp	9e541fce7a02cec0
+4169	21268	7963450452926388	CMakeFiles/LR4.dir/LR4_autogen/mocs_compilation.cpp.obj	c41c1c8b763eef30
+4447	21786	7963450455704649	CMakeFiles/LR4.dir/main.cpp.obj	37fc27c86020b514
+4698	24054	7963450458217805	CMakeFiles/LR4.dir/task5.cpp.obj	c7cccfb8ceb5cee4
+24056	26469	7963450651795082	LR4.exe	6f2eeebdeacc7dee
+30	226	7975905002552940	CMakeFiles/clean.additional	6739b0c043762088
+227	325	7975905004554215	clean	7cad43144eea5c8
+39	1998	7975905027120907	LR4_autogen/timestamp	9e541fce7a02cec0
+39	1998	7975905027120907	LR4_autogen/mocs_compilation.cpp	9e541fce7a02cec0
+39	1998	7975905027120907	C:/Vika/553501/OAiP/LR4qt/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/LR4_autogen/timestamp	9e541fce7a02cec0
+39	1998	7975905027120907	C:/Vika/553501/OAiP/LR4qt/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/LR4_autogen/mocs_compilation.cpp	9e541fce7a02cec0
+2000	12761	7975905028833138	CMakeFiles/LR4.dir/LR4_autogen/mocs_compilation.cpp.obj	c41c1c8b763eef30
+2106	13125	7975905029828097	CMakeFiles/LR4.dir/main.cpp.obj	37fc27c86020b514
+2218	13776	7975905030968849	CMakeFiles/LR4.dir/task5.cpp.obj	c7cccfb8ceb5cee4
+13776	14970	7975905146598690	LR4.exe	6f2eeebdeacc7dee

@@ -1,0 +1,3 @@
+C:/Vika/553501/OAiP/LR4/build/CMakeFiles/Lab4.dir
+C:/Vika/553501/OAiP/LR4/build/CMakeFiles/edit_cache.dir
+C:/Vika/553501/OAiP/LR4/build/CMakeFiles/rebuild_cache.dir

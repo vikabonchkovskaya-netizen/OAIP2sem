@@ -1,0 +1,6 @@
+module lr1
+typeinfo applr1.qmltypes
+prefer :/qt/qml/lr1/
+Main 254.0 Main.qml
+depends QtQuick
+

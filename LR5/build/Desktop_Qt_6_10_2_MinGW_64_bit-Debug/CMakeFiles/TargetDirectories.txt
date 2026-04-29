@@ -1,0 +1,5 @@
+C:/Vika/553501/OAiP/LR5/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/LR5.dir
+C:/Vika/553501/OAiP/LR5/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/Vika/553501/OAiP/LR5/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/Vika/553501/OAiP/LR5/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/LR5_autogen_timestamp_deps.dir
+C:/Vika/553501/OAiP/LR5/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/LR5_autogen.dir

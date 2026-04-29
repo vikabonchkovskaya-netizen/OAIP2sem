@@ -1,0 +1,5 @@
+C:/Users/Admin/Documents/LR2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/LabWork2_Date.dir
+C:/Users/Admin/Documents/LR2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/Users/Admin/Documents/LR2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/Admin/Documents/LR2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/LabWork2_Date_autogen_timestamp_deps.dir
+C:/Users/Admin/Documents/LR2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/LabWork2_Date_autogen.dir

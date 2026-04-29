@@ -1,0 +1,15 @@
+# ninja log v6
+28	4119	7958929086416219	FileExplorerApp_autogen/timestamp	f94c2cbee7208459
+28	4119	7958929086416219	FileExplorerApp_autogen/mocs_compilation.cpp	f94c2cbee7208459
+28	4119	7958929086416219	C:/Users/Admin/Documents/FileExplorerApp/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/FileExplorerApp_autogen/timestamp	f94c2cbee7208459
+28	4119	7958929086416219	C:/Users/Admin/Documents/FileExplorerApp/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/FileExplorerApp_autogen/mocs_compilation.cpp	f94c2cbee7208459
+4161	25406	7958929089934994	CMakeFiles/FileExplorerApp.dir/main.cpp.obj	c47a6b4c9c7606
+4150	25454	7958929089822476	CMakeFiles/FileExplorerApp.dir/FileExplorerApp_autogen/mocs_compilation.cpp.obj	1911edc174dc0c65
+4175	26492	7958929090067406	CMakeFiles/FileExplorerApp.dir/mainwindow.cpp.obj	ca79a1b56b38efe9
+26492	28973	7958929313246618	FileExplorerApp.exe	59d7d4feea4b61d8
+51	661	7958932022801556	FileExplorerApp_autogen/timestamp	f94c2cbee7208459
+51	661	7958932022801556	FileExplorerApp_autogen/mocs_compilation.cpp	f94c2cbee7208459
+51	661	7958932022801556	C:/Users/Admin/Documents/FileExplorerApp/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/FileExplorerApp_autogen/timestamp	f94c2cbee7208459
+51	661	7958932022801556	C:/Users/Admin/Documents/FileExplorerApp/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/FileExplorerApp_autogen/mocs_compilation.cpp	f94c2cbee7208459
+665	16250	7958932028931316	CMakeFiles/FileExplorerApp.dir/mainwindow.cpp.obj	ca79a1b56b38efe9
+16250	18269	7958932184781158	FileExplorerApp.exe	59d7d4feea4b61d8

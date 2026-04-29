@@ -1,0 +1,5 @@
+
+cd C:\Vika\553501\OAiP\LR4
+C:\msys64\ucrt64\bin\g++.exe -std=c++11 -o Lab4.exe main.cpp task1.cpp task2.
+.\Lab4.exe
+

@@ -1,0 +1,19 @@
+# ninja log v7
+15	3066	7965966570800464	LR6_autogen/timestamp	2b250dc83d2c139
+15	3066	7965966570800464	LR6_autogen/mocs_compilation.cpp	2b250dc83d2c139
+15	3066	7965966570800464	C:/Vika/553501/OAiP/LR6/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/LR6_autogen/timestamp	2b250dc83d2c139
+15	3066	7965966570800464	C:/Vika/553501/OAiP/LR6/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/LR6_autogen/mocs_compilation.cpp	2b250dc83d2c139
+3081	19129	7965966573835956	CMakeFiles/LR6.dir/LR6_autogen/mocs_compilation.cpp.obj	c2f81b386e7ed0bd
+3258	19701	7965966575608824	CMakeFiles/LR6.dir/main.cpp.obj	24109d7ad60ae03
+75	1321	7965968240243716	LR6_autogen/timestamp	2b250dc83d2c139
+75	1321	7965968240243716	LR6_autogen/mocs_compilation.cpp	2b250dc83d2c139
+75	1321	7965968240243716	C:/Vika/553501/OAiP/LR6/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/LR6_autogen/timestamp	2b250dc83d2c139
+75	1321	7965968240243716	C:/Vika/553501/OAiP/LR6/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/LR6_autogen/mocs_compilation.cpp	2b250dc83d2c139
+1325	20273	7965968252736058	CMakeFiles/LR6.dir/mainwindow.cpp.obj	996f1224bca202b1
+20275	22667	7965968442239175	LR6.exe	8e7349eecce99476
+21	262	7987593559249751	LR6_autogen/timestamp	2b250dc83d2c139
+21	262	7987593559249751	LR6_autogen/mocs_compilation.cpp	2b250dc83d2c139
+21	262	7987593559249751	C:/Vika/553501/OAiP/LR6/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/LR6_autogen/timestamp	2b250dc83d2c139
+21	262	7987593559249751	C:/Vika/553501/OAiP/LR6/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/LR6_autogen/mocs_compilation.cpp	2b250dc83d2c139
+264	11323	7987593561681242	CMakeFiles/LR6.dir/mainwindow.cpp.obj	996f1224bca202b1
+11324	11842	7987593672276204	LR6.exe	8e7349eecce99476

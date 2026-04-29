@@ -1,0 +1,38 @@
+cmake_minimum_required(VERSION 3.16)
+
+project(Lab4 VERSION 1.0 LANGUAGES CXX)
+
+# Стандарт C++11
+set(CMAKE_CXX_STANDARD 11)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+# Исходные файлы
+set(SOURCES
+    main.cpp
+    task1.cpp
+    task2.cpp
+    task3.cpp
+)
+
+# Заголовочные файлы
+set(HEADERS
+    task1.h
+    task2.h
+    task3.h
+    task4.h
+)
+
+# Создание исполняемого файла
+add_executable(Lab4 ${SOURCES} ${HEADERS})
+
+# Для Windows - консольное приложение
+if(WIN32)
+    set_target_properties(Lab4 PROPERTIES
+        WIN32_EXECUTABLE FALSE
+    )
+endif()
+
+# Опционально: добавить флаги компиляции
+if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
+    target_compile_options(Lab4 PRIVATE -Wall -Wextra)
+endif()

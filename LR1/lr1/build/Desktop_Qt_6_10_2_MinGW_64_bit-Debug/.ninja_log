@@ -1,0 +1,19 @@
+# ninja log v6
+2400	16357	7927932403814051	CMakeFiles/lr1.dir/lr1_autogen/mocs_compilation.cpp.obj	2d216c27d045dbe4
+191	2386	7927932401984471	C:/Vika/553501/OAiP/LR1/lr1/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/lr1_autogen/timestamp	e8802cbfeee27cf5
+191	2386	7927932401984471	lr1_autogen/mocs_compilation.cpp	e8802cbfeee27cf5
+10	192	7927933920478202	C:/Vika/553501/OAiP/LR1/lr1/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/cmake.verify_globs	b28f097587654bc1
+191	2386	7927932401984471	lr1_autogen/timestamp	e8802cbfeee27cf5
+191	2386	7927932401984471	C:/Vika/553501/OAiP/LR1/lr1/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/lr1_autogen/mocs_compilation.cpp	e8802cbfeee27cf5
+2519	16465	7927932405005076	CMakeFiles/lr1.dir/main.cpp.obj	35e901f1fe7883cf
+192	2032	7927933937855794	build.ninja	1242b32b97413cd3
+8	152	7927933939661706	C:/Vika/553501/OAiP/LR1/lr1/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/cmake.verify_globs	b28f097587654bc1
+189	1953	7927933957496487	lr1_autogen/timestamp	e8802cbfeee27cf5
+189	1953	7927933957496487	lr1_autogen/mocs_compilation.cpp	e8802cbfeee27cf5
+189	1953	7927933957496487	C:/Vika/553501/OAiP/LR1/lr1/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/lr1_autogen/timestamp	e8802cbfeee27cf5
+189	1953	7927933957496487	C:/Vika/553501/OAiP/LR1/lr1/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/lr1_autogen/mocs_compilation.cpp	e8802cbfeee27cf5
+1955	12694	7927933959125485	CMakeFiles/lr1.dir/lr1_autogen/mocs_compilation.cpp.obj	2d216c27d045dbe4
+2064	12883	7927933960219334	CMakeFiles/lr1.dir/main.cpp.obj	35e901f1fe7883cf
+2215	13430	7927933961734384	CMakeFiles/lr1.dir/mainwindow.cpp.obj	c98ff9b3672cee0
+13431	14992	7927934073891265	lr1.exe	7100811852a9eeec
+10	174	7927934637948654	C:/Vika/553501/OAiP/LR1/lr1/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/cmake.verify_globs	b28f097587654bc1

@@ -1,0 +1,22 @@
+# ninja log v6
+17	3619	7941557912836159	LabWork2_Date_autogen/timestamp	256276bc1908a49f
+17	3619	7941557912836159	LabWork2_Date_autogen/mocs_compilation.cpp	256276bc1908a49f
+17	3619	7941557912836159	C:/Users/Admin/Documents/LR2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/LabWork2_Date_autogen/timestamp	256276bc1908a49f
+17	3619	7941557912836159	C:/Users/Admin/Documents/LR2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/LabWork2_Date_autogen/mocs_compilation.cpp	256276bc1908a49f
+3880	19711	7941557919058392	CMakeFiles/LabWork2_Date.dir/date.cpp.obj	9901123948344dd6
+3637	25743	7941557916630890	CMakeFiles/LabWork2_Date.dir/LabWork2_Date_autogen/mocs_compilation.cpp.obj	59aff7a525e0fa1
+3648	25898	7941557916733359	CMakeFiles/LabWork2_Date.dir/main.cpp.obj	e401b9a6f5c338fd
+46	3945	7941560589490608	LabWork2_Date_autogen/timestamp	256276bc1908a49f
+46	3945	7941560589490608	LabWork2_Date_autogen/mocs_compilation.cpp	256276bc1908a49f
+46	3945	7941560589490608	C:/Users/Admin/Documents/LR2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/LabWork2_Date_autogen/timestamp	256276bc1908a49f
+46	3945	7941560589490608	C:/Users/Admin/Documents/LR2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/LabWork2_Date_autogen/mocs_compilation.cpp	256276bc1908a49f
+3950	28115	7941560592169138	CMakeFiles/LabWork2_Date.dir/LabWork2_Date_autogen/mocs_compilation.cpp.obj	59aff7a525e0fa1
+4182	28280	7941560594487817	CMakeFiles/LabWork2_Date.dir/main.cpp.obj	e401b9a6f5c338fd
+45	3347	7941565410280488	LabWork2_Date_autogen/timestamp	256276bc1908a49f
+45	3347	7941565410280488	LabWork2_Date_autogen/mocs_compilation.cpp	256276bc1908a49f
+45	3347	7941565410280488	C:/Users/Admin/Documents/LR2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/LabWork2_Date_autogen/timestamp	256276bc1908a49f
+45	3347	7941565410280488	C:/Users/Admin/Documents/LR2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/LabWork2_Date_autogen/mocs_compilation.cpp	256276bc1908a49f
+3351	25585	7941565412568488	CMakeFiles/LabWork2_Date.dir/LabWork2_Date_autogen/mocs_compilation.cpp.obj	59aff7a525e0fa1
+3574	25627	7941565414807872	CMakeFiles/LabWork2_Date.dir/main.cpp.obj	e401b9a6f5c338fd
+3587	26964	7941565414940692	CMakeFiles/LabWork2_Date.dir/mainwindow.cpp.obj	3fec0d7bb4af57a4
+26964	29321	7941565648711655	LabWork2_Date.exe	26b2e85e80d80a0f

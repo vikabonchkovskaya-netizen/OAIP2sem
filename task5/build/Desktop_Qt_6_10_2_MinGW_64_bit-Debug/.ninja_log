@@ -1,0 +1,9 @@
+# ninja log v7
+22	5497	7963895793812838	FileExplorerApp_autogen/timestamp	e307894826827394
+22	5497	7963895793812838	FileExplorerApp_autogen/mocs_compilation.cpp	e307894826827394
+22	5497	7963895793812838	C:/Vika/553501/OAiP/task5/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/FileExplorerApp_autogen/timestamp	e307894826827394
+22	5497	7963895793812838	C:/Vika/553501/OAiP/task5/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/FileExplorerApp_autogen/mocs_compilation.cpp	e307894826827394
+5515	25906	7963895797748961	CMakeFiles/FileExplorerApp.dir/FileExplorerApp_autogen/mocs_compilation.cpp.obj	40d63bf860fa9022
+5726	26194	7963895799855062	CMakeFiles/FileExplorerApp.dir/main.cpp.obj	193723e5abc06e58
+5954	27498	7963895802137039	CMakeFiles/FileExplorerApp.dir/mainwindow.cpp.obj	3b391f2c8452b5f5
+27499	30011	7963896017584876	FileExplorerApp.exe	c84c37a05dfae0eb

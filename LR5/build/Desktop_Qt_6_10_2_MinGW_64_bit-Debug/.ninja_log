@@ -1,0 +1,15 @@
+# ninja log v7
+45	8853	7975957851686540	LR5_autogen/timestamp	f2122e8eaf311d21
+45	8853	7975957851686540	LR5_autogen/mocs_compilation.cpp	f2122e8eaf311d21
+45	8853	7975957851686540	C:/Vika/553501/OAiP/LR5/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/LR5_autogen/timestamp	f2122e8eaf311d21
+45	8853	7975957851686540	C:/Vika/553501/OAiP/LR5/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/LR5_autogen/mocs_compilation.cpp	f2122e8eaf311d21
+11043	21687	7975957878370034	CMakeFiles/LR5.dir/task2_string.cpp.obj	85f69e6e6c4f34f8
+9134	49578	7975957859279202	CMakeFiles/LR5.dir/main.cpp.obj	cff4ebdd2fb423bd
+8864	62722	7975957856580866	CMakeFiles/LR5.dir/LR5_autogen/mocs_compilation.cpp.obj	29308a9f619a14e5
+10416	59012	7975957872105786	CMakeFiles/LR5.dir/task2.cpp.obj	983985a63427123f
+21688	68346	7975957984820487	CMakeFiles/LR5.dir/task3.cpp.obj	c5726752c91020cc
+9411	61887	7975957862053212	CMakeFiles/LR5.dir/mainwindow.cpp.obj	2d3c9478934cc378
+9917	67079	7975957867113021	CMakeFiles/LR5.dir/task1.cpp.obj	419f7adcd492cedc
+68346	72753	7975958451399490	LR5.exe	d4b4c79486653ee5
+20	240	7975957758785039	CMakeFiles/clean.additional	6739b0c043762088
+241	372	7975957760994914	clean	7cad43144eea5c8

@@ -1,0 +1,12 @@
+# ninja log v7
+93	1314	7963115794246096	CMakeFiles/Lab4.dir/task1.cpp.obj	d638ad5a472f610d
+179	1347	7963115795109984	CMakeFiles/Lab4.dir/task2.cpp.obj	743ac9bfd4c5c413
+307	1422	7963115796396676	CMakeFiles/Lab4.dir/task3.cpp.obj	d96e3833706744f6
+5	1886	7963115793365381	CMakeFiles/Lab4.dir/main.cpp.obj	227ff341ebfa5f4c
+1890	2874	7963115812174120	Lab4.exe	2e2e8b3cf6f511f5
+33	2528	7963198869833572	CMakeFiles/Lab4.dir/main.cpp.obj	227ff341ebfa5f4c
+134	2649	7963198870847921	CMakeFiles/Lab4.dir/task1.cpp.obj	d638ad5a472f610d
+2650	4039	7963198896005805	Lab4.exe	2e2e8b3cf6f511f5
+147	3155	7963203845766182	CMakeFiles/Lab4.dir/task1.cpp.obj	d638ad5a472f610d
+22	3220	7963203844513905	CMakeFiles/Lab4.dir/main.cpp.obj	227ff341ebfa5f4c
+37	1384	7963354084034901	CMakeFiles/Lab4.dir/main.cpp.obj	227ff341ebfa5f4c
